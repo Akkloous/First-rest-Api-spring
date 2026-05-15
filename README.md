@@ -141,4 +141,4 @@ It allows you to create, read, update and delete products.
 ## Swagger UI
 **URL:** `http://localhost:8080/swagger-ui/index.html`
 
-![Swagger UI](screenshots/swagger.png)
+![Swagger UI](screenshots/UI.png)
