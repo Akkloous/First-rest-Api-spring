@@ -126,7 +126,7 @@ It allows you to create, read, update and delete products.
     "message": "Product with 999 not found"
 }
 ```
-![Not Found Error](screenshots/error.png)
+![Not Found Error](screenshots/Error.png)
 
 ---
 
